@@ -5,9 +5,288 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Styles with Pure Black Background and Maximum Contrast */
+body.dark-mode {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode text colors - Maximum contrast */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #ffffff !important;
+}
+
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode div,
+body.dark-mode label {
+  color: #ffffff !important;
+}
+
+/* Secondary text with high contrast */
+body.dark-mode [class*="Description"],
+body.dark-mode [class*="Subtitle"],
+body.dark-mode [class*="Secondary"] {
+  color: #cccccc !important;
+}
+
+/* Dark mode for form elements - High contrast */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #111111 !important;
+  border: 2px solid #666666 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus,
+body.dark-mode select:focus {
+  border-color: #ffffff !important;
+  background-color: #222222 !important;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2) !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #888888 !important;
+}
+
+/* Dark mode for buttons - High contrast */
+body.dark-mode button {
+  background-color: #222222 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+body.dark-mode button:hover {
+  background-color: #333333 !important;
+  border-color: #888888 !important;
+}
+
+/* Dark mode for cards and panels - Pure black with white borders */
+body.dark-mode [class*="Card"],
+body.dark-mode [class*="Panel"],
+body.dark-mode [class*="Container"],
+body.dark-mode [class*="Content"] {
+  background-color: #000000 !important;
+  border: 2px solid #666666 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for styled components */
+body.dark-mode [class*="styled"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for sidebar - Black with white text */
+body.dark-mode [class*="Sidebar"] {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-right: 2px solid #666666 !important;
+}
+
+/* Dark mode for message bubbles - High contrast */
+body.dark-mode [class*="Message"] {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #666666 !important;
+}
+
+/* Dark mode for user messages */
+body.dark-mode [class*="Message"][class*="User"] {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for analytics panels */
+body.dark-mode [class*="Analytics"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for webcam panel */
+body.dark-mode [class*="Webcam"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for settings */
+body.dark-mode [class*="Settings"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for info cards - Black with white borders */
+body.dark-mode [class*="Info"] {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for data management - High contrast */
+body.dark-mode [class*="DataManagement"] {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for danger zone - Black with red border */
+body.dark-mode [class*="Danger"] {
+  background-color: #111111 !important;
+  border: 2px solid #ff4444 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for preference sections */
+body.dark-mode [class*="Preference"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-bottom: 2px solid #666666 !important;
+}
+
+/* Dark mode for headers */
+body.dark-mode [class*="Header"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-bottom: 2px solid #666666 !important;
+}
+
+/* Dark mode for main content areas */
+body.dark-mode [class*="Main"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for chat areas */
+body.dark-mode [class*="Chat"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Dark mode for conversation items */
+body.dark-mode [class*="Conversation"] {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #666666 !important;
+}
+
+body.dark-mode [class*="Conversation"]:hover {
+  background-color: #222222 !important;
+}
+
+/* Dark mode for active conversation */
+body.dark-mode [class*="Conversation"][class*="active"] {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+/* Override for primary buttons - Keep brand color but ensure visibility */
+body.dark-mode button[class*="Primary"],
+body.dark-mode button[style*="667eea"],
+body.dark-mode [class*="StartChat"],
+body.dark-mode [class*="SavePreferences"],
+body.dark-mode [class*="Export"],
+body.dark-mode [class*="NewConversation"] {
+  background: #667eea !important;
+  color: #ffffff !important;
+  border: 2px solid #667eea !important;
+}
+
+body.dark-mode button[class*="Primary"]:hover,
+body.dark-mode button[style*="667eea"]:hover,
+body.dark-mode [class*="StartChat"]:hover,
+body.dark-mode [class*="SavePreferences"]:hover,
+body.dark-mode [class*="Export"]:hover,
+body.dark-mode [class*="NewConversation"]:hover {
+  background: #5a6fd8 !important;
+  border-color: #5a6fd8 !important;
+}
+
+/* Override for delete buttons - Keep red but ensure visibility */
+body.dark-mode [class*="Delete"] {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border: 2px solid #dc2626 !important;
+}
+
+body.dark-mode [class*="Delete"]:hover {
+  background: #b91c1c !important;
+  border-color: #b91c1c !important;
+}
+
+/* Dark mode for toggle switches */
+body.dark-mode [class*="Toggle"] {
+  background-color: #333333 !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for emotion bars and charts */
+body.dark-mode [class*="Emotion"],
+body.dark-mode [class*="Chart"],
+body.dark-mode [class*="Bar"] {
+  border: 1px solid #666666 !important;
+}
+
+/* Dark mode for stats cards */
+body.dark-mode [class*="Stat"] {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+/* Dark mode for empty states */
+body.dark-mode [class*="Empty"] {
+  color: #cccccc !important;
+}
+
+/* Dark mode for input panels */
+body.dark-mode [class*="Input"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-top: 2px solid #666666 !important;
+}
+
+/* Dark mode for action buttons */
+body.dark-mode [class*="Action"] {
+  background-color: #222222 !important;
+  color: #ffffff !important;
+  border: 2px solid #666666 !important;
+}
+
+body.dark-mode [class*="Action"]:hover {
+  background-color: #333333 !important;
+}
+
+/* Ensure all borders are visible in dark mode */
+body.dark-mode * {
+  border-color: #666666 !important;
+}
+
+/* Special handling for gradients in dark mode */
+body.dark-mode [style*="gradient"] {
+  background: #000000 !important;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/* Dark mode for code elements */
+body.dark-mode code {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #666666 !important;
 }
